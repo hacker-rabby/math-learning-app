@@ -16,4 +16,18 @@ api.interceptors.request.use((config) => {
   return config;
 });
 
+export const questionService = {
+  getAll: () => api.get("/api/questions"),
+  getById: (id) => api.get(`/api/questions/${id}`),
+  getByCategory: (category) => api.get(`/api/questions/category/${category}`),
+  create: (question) => api.post("/api/questions", question),
+  update: (id, question) => api.put(`/api/questions/${id}`, question),
+  remove: (id) => api.delete(`/api/questions/${id}`),
+};
+
+export const scoreService = {
+  save: (score) => api.post("/api/scores", score),
+  getAll: () => api.get("/api/scores"),
+};
+
 export default api;
