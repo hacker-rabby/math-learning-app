@@ -9,17 +9,17 @@ const api = axios.create({
 })
 
 export const questionService = {
-  getAll: () => api.get('/questions'),
-  getById: (id) => api.get(`/questions/${id}`),
-  getByCategory: (category) => api.get(`/questions/category/${category}`),
-  create: (question) => api.post('/questions', question),
-  update: (id, question) => api.put(`/questions/${id}`, question),
-  remove: (id) => api.delete(`/questions/${id}`),
+  getAll: () => api.get('/api/questions'),
+  getById: (id) => api.get(`/api/questions/${id}`),
+  getByCategory: (category) => api.get(`/api/questions/category/${category}`),
+  create: (question) => api.post('/api/questions', question),
+  update: (id, question) => api.put(`/api/questions/${id}`, question),
+  remove: (id) => api.delete(`/api/questions/${id}`),
 }
 
 export const scoreService = {
-  save: (score) => api.post('/scores', score),
-  getAll: () => api.get('/scores'),
+  save: (score) => api.post('/api/scores', score),
+  getAll: () => api.get('/api/scores'),
 }
 
 export default api
