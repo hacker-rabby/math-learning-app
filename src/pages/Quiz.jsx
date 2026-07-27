@@ -44,7 +44,7 @@ export default function Quiz() {
           navigate('/result', { state: { score: isCorrect ? score + 1 : score, total: questions.length } })
         })
       }
-    }, 900)
+    }, 200)
   }
 
   const options = [q.optionA, q.optionB, q.optionC].filter(Boolean)
